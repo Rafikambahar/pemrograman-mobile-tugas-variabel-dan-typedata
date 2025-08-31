@@ -19,7 +19,7 @@ Perhitungan:
 
 ## Cara Menjalankan Program
 1. Pastikan sudah menginstal Dart SDK  
-   👉 [Download Dart](https://dart.dev/get-dart)
+    [Download Dart](https://dart.dev/get-dart)
 2. Clone repository ini:
    ```bash
    git clone https://github.com/username/pemrograman-mobile-tugas-variabel-dan-typedata.git
