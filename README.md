@@ -22,4 +22,4 @@ Perhitungan:
     [Download Dart](https://dart.dev/get-dart)
 2. Clone repository ini:
    ```bash
-   git clone https://github.com/username/pemrograman-mobile-tugas-variabel-dan-typedata.git
+   git clone https://github.com/Rafikambahar/pemrograman-mobile-tugas-variabel-dan-typedata.git
